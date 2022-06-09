@@ -12,7 +12,8 @@ Then insert this code:
 ```lua
 local data = {
 	moderators = {},
-	message_deletion = false
+	message_deletion = false,
+        colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)}
 }
 
 require(9856571623)(data)
@@ -65,7 +66,9 @@ Then insert this code to the script you just created:
 ```lua
 local data = {
 	moderators = {},
-	message_deletion = false
+	message_deletion = false,
+        colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)}
+        
 }
 
 require(script.MainModule)(data)
