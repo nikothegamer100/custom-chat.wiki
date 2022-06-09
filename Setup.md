@@ -14,6 +14,7 @@ local data = {
 	moderators = {},
 	message_deletion = false,
         colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)}
+--"colors" setting is optional.
 }
 
 require(9856571623)(data)
@@ -35,7 +36,8 @@ Your code should be looking something like this now:
 local data = {
 	moderators = {},
 	message_deletion = false,
-        colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)}
+        colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)},
+--"colors" setting is optional.
 }
 
 table.insert(data.moderators,"Voxelstice")
@@ -68,7 +70,8 @@ Then insert this code to the script you just created:
 local data = {
 	moderators = {},
 	message_deletion = false,
-        colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)}
+        colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)},
+--"colors" setting is optional.
         
 }
 
