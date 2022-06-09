@@ -34,7 +34,8 @@ Your code should be looking something like this now:
 ```lua
 local data = {
 	moderators = {},
-	message_deletion = false
+	message_deletion = false,
+        colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)}
 }
 
 table.insert(data.moderators,"Voxelstice")
