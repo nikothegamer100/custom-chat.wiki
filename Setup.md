@@ -14,7 +14,6 @@ local data = {
 	moderators = {},
 	message_deletion = false,
         colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)}
---"colors" setting is optional.
 }
 
 require(9856571623)(data)
@@ -37,7 +36,6 @@ local data = {
 	moderators = {},
 	message_deletion = false,
         colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)},
---"colors" setting is optional.
 }
 
 table.insert(data.moderators,"Voxelstice")
@@ -46,6 +44,8 @@ require(9856571623)(data)
 ```
 
 If you want to toggle message deletion, you can change the bool of message_deletion to `true`.
+
+Planned: Editing the colors table
 
 # Alternative method of doing the thing
 This method is optional and is only recommended to be used by experienced users. This method also won't have the most recent updates as you have to manually update it.
@@ -71,7 +71,6 @@ local data = {
 	moderators = {},
 	message_deletion = false,
         colors = {messageInput = {text = Color3.new(1,0,0)}, background = { Color3.new(0,1,1)}}, messages = {background: Color3.new(0,0,0)},
---"colors" setting is optional.
         
 }
 
