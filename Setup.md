@@ -22,7 +22,7 @@ require(9856571623)(data)
 
 Now it should be running like normal. You can name the script to anything you want, but it's best to keep it named "NikoCustomChatLoader". (optional!)
 
-If something errors from the module, indicated by the "Failure while loading the cat.", it's mostly likely you have done something wrong.
+If something errors from the module, indicated by the "Failure while loading the chat.", it's mostly likely you have done something wrong.
 
 ## Step 2 - Changing Parts of the Config (data table)
 If you want to add the list of moderators, you can do by doing something like this before the require part:
